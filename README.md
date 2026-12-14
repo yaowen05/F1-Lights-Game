@@ -76,6 +76,12 @@ Or skip the hardware and run it in the [Wokwi simulator](https://wokwi.com/proje
 - [ ] Two-player mode with a second button
 - [ ] A button combo to reset the leaderboard
 
+## Acknowledgements
+
+- F1 logo converted to a byte array with [image2cpp](https://javl.github.io/image2cpp/)
+- OLED screen layouts designed with [Lopaka](https://lopaka.app)
+- Simulated in [Wokwi](https://wokwi.com)
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
