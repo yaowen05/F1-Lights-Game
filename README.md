@@ -69,12 +69,12 @@ Or skip the hardware and run it in the [Wokwi simulator](https://wokwi.com/proje
 - I²C, and remapping it to other pins on the ESP32
 - Saving data to flash with `Preferences` so the leaderboard survives a restart
 - Drawing text and bitmaps on an SSD1306 OLED
+- A problem that I faced initially was having to rebuild the circuit over and over because I didn't consider the placement of one component. To solve this issue, I planned out roughly where I would like to put all the components first and if I decide to change any of the position I will check if the other components will not be interrupted
 
 ## Next steps
 
 - [ ] Two-player mode with a second button
 - [ ] A button combo to reset the leaderboard
-- [ ] Debounce the button so one press can never register twice
 
 ## License
 
