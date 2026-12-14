@@ -7,7 +7,7 @@ An ESP32 game that recreates a Formula 1 race start. Five red lights come on one
 ## Features
 
 - Five-light F1 start sequence, one light per second, with a beep as each light comes on
-- Random hold of 0.2–3 s before lights out, so the start can't be predicted
+- Random hold of 0.2–3 s before lights out as per F1 regulations
 - Reaction time measured with `millis()` and shown on a 128×64 OLED
 - Jump-start detection: pressing while the lights are coming on or held counts as a jump start
 - "Chill Out!" warning if you press during the "Get Ready..." screen
