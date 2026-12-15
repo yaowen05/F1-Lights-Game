@@ -59,7 +59,7 @@ Instead of `delay()`, the waits during the start sequence use a `waitAndWatch()`
 
 The OLED uses custom I²C pins set with `Wire.begin(OLED_SDA, OLED_SCL)`, because GPIO 21 and 22 (the ESP32's default I²C pins) are used by the lights.
 
-![Wiring diagram](docs/wiring.png)
+![Wiring diagram](wiring.png)
 
 ## Build and upload
 
