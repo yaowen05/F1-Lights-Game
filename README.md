@@ -1,3 +1,13 @@
+## 🚧 TO ADD (delete this section when done)
+
+- [ ] **Upload the code.** The repo only has README.md and LICENSE. Add the sketch as `f1_lights/f1_lights.ino` (the Arduino IDE needs the folder and file names to match), and optionally `diagram.json` and `libraries.txt` from Wokwi
+- [ ] **Demo GIF or video** (5–10 s of the lights going out and a time on the OLED), saved as `docs/demo.gif` and shown under the intro with `![Demo](docs/demo.gif)`
+- [ ] **Wiring diagram:** a screenshot of the Wokwi circuit as `docs/wiring.png`, shown under Wiring with `![Wiring diagram](docs/wiring.png)`
+- [ ] **Photo of the real build** as `docs/build.jpg`, if you built it on hardware
+- [ ] **Hardware table:** check the exact ESP32 board, the resistor value and the buzzer type (`tone()` needs a passive buzzer)
+- [ ] **What I learned:** add a bug you hit and how you fixed it
+- [ ] **Repo About box** (gear icon on the repo page): a one-line description, the Wokwi link as the website, and topics like `esp32`, `arduino`, `wokwi`, `oled`
+
 # F1 Lights Reaction Timer
 
 An ESP32 game that recreates a Formula 1 race start. Five red lights come on one by one, then go out after a random delay, and you hit the button as fast as you can. Your reaction time shows on an OLED screen in milliseconds, and your top 5 times are saved on a leaderboard that survives a restart.
