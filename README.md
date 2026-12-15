@@ -35,7 +35,7 @@ Instead of `delay()`, the waits during the start sequence use a `waitAndWatch()`
 | Red 5 mm LED | 5 | |
 | 220 Ω resistor | 5 | one per LED |
 | Push button | 1 | uses the internal pull-up |
-| Buzzer | 1 | driven with `tone()` |
+| Passive Buzzer | 1 | driven with `tone()` |
 | SSD1306 0.96" I²C OLED (128×64) | 1 | address `0x3C` |
 | Breadboard and jumper wires | – | |
 
