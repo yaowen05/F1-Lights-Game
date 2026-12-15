@@ -4,8 +4,6 @@
 - [ ] **Demo GIF or video** (5–10 s of the lights going out and a time on the OLED), saved as `docs/demo.gif` and shown under the intro with `![Demo](docs/demo.gif)`
 - [ ] **Wiring diagram:** a screenshot of the Wokwi circuit as `docs/wiring.png`, shown under Wiring with `![Wiring diagram](docs/wiring.png)`
 - [ ] **Photo of the real build** as `docs/build.jpg`, if you built it on hardware
-- [ ] **Hardware table:** check the exact ESP32 board, the resistor value and the buzzer type (`tone()` needs a passive buzzer)
-- [ ] **What I learned:** add a bug you hit and how you fixed it
 - [ ] **Repo About box** (gear icon on the repo page): a one-line description, the Wokwi link as the website, and topics like `esp32`, `arduino`, `wokwi`, `oled`
 
 # F1 Lights Reaction Timer
