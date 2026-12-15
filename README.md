@@ -1,7 +1,6 @@
 ## 🚧 TO ADD (delete this section when done)
 
 - [ ] **Demo GIF or video** (5–10 s of the lights going out and a time on the OLED). Upload it as `docs/demo.gif` and add `![Demo](docs/demo.gif)` under the intro
-- [ ] **Wiring diagram:** a screenshot of the Wokwi circuit. Upload it as `docs/wiring.png` and add `![Wiring diagram](docs/wiring.png)` under the Wiring heading
 - [ ] **Repo About box** (gear icon next to "About" on the repo page): it's still empty. Add a one-line description, the Wokwi link as the website, and topics like `esp32`, `platformio`, `wokwi`, `oled`
 
 # F1 Lights Reaction Timer
@@ -59,6 +58,8 @@ Instead of `delay()`, the waits during the start sequence use a `waitAndWatch()`
 | OLED VCC / GND | 3V3 / GND |
 
 The OLED uses custom I²C pins set with `Wire.begin(OLED_SDA, OLED_SCL)`, because GPIO 21 and 22 (the ESP32's default I²C pins) are used by the lights.
+
+![Wiring diagram](docs/wiring.png)
 
 ## Build and upload
 
