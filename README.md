@@ -1,14 +1,14 @@
 ## 🚧 TO ADD (delete this section when done)
 
-- [ ] **Upload the code.** The repo only has README.md and LICENSE. Add the sketch as `f1_lights/f1_lights.ino` (the Arduino IDE needs the folder and file names to match), and optionally `diagram.json` and `libraries.txt` from Wokwi
-- [ ] **Demo GIF or video** (5–10 s of the lights going out and a time on the OLED), saved as `docs/demo.gif` and shown under the intro with `![Demo](docs/demo.gif)`
-- [ ] **Wiring diagram:** a screenshot of the Wokwi circuit as `docs/wiring.png`, shown under Wiring with `![Wiring diagram](docs/wiring.png)`
-- [ ] **Photo of the real build** as `docs/build.jpg`, if you built it on hardware
-- [ ] **Repo About box** (gear icon on the repo page): a one-line description, the Wokwi link as the website, and topics like `esp32`, `arduino`, `wokwi`, `oled`
+- [ ] **Demo GIF or video** (5–10 s of the lights going out and a time on the OLED). Upload it as `docs/demo.gif` and add `![Demo](docs/demo.gif)` under the intro
+- [ ] **Wiring diagram:** a screenshot of the Wokwi circuit. Upload it as `docs/wiring.png` and add `![Wiring diagram](docs/wiring.png)` under the Wiring heading
+- [ ] **Repo About box** (gear icon next to "About" on the repo page): it's still empty. Add a one-line description, the Wokwi link as the website, and topics like `esp32`, `platformio`, `wokwi`, `oled`
 
 # F1 Lights Reaction Timer
 
 An ESP32 game that recreates a Formula 1 race start. Five red lights come on one by one, then go out after a random delay, and you hit the button as fast as you can. Your reaction time shows on an OLED screen in milliseconds, and your top 5 times are saved on a leaderboard that survives a restart.
+
+![Finished build](build.jpg)
 
 🧪 [Try it in Wokwi](https://wokwi.com/projects/480902183433964545)
 
@@ -62,10 +62,13 @@ The OLED uses custom I²C pins set with `Wire.begin(OLED_SDA, OLED_SCL)`, becaus
 
 ## Build and upload
 
-1. Install the [Arduino IDE](https://www.arduino.cc/en/software) and add the ESP32 board package (Boards Manager → "esp32 by Espressif").
-2. Install the libraries **Adafruit SSD1306** and **Adafruit GFX** from the Library Manager. `Preferences` comes with the ESP32 core.
-3. Open the sketch, select **ESP32 Dev Module**, choose your port and click Upload.
-4. On Windows or macOS you may need the [CP210x USB driver](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers).
+This is a [PlatformIO](https://platformio.org/) project. The code is in `src/main.cpp`, and `platformio.ini` sets the board (`esp32dev`) and the libraries.
+
+1. Install [VS Code](https://code.visualstudio.com/) and the **PlatformIO IDE** extension.
+2. Clone this repo and open the folder in VS Code. PlatformIO reads `platformio.ini` and installs the Adafruit SSD1306, GFX and BusIO libraries automatically.
+3. Plug in the ESP32 and click **Upload** (→) in the PlatformIO toolbar at the bottom.
+4. Open the **Serial Monitor** (plug icon) to see messages at 115200 baud.
+5. On Windows or macOS you may need the [CP210x USB driver](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers).
 
 Or skip the hardware and run it in the [Wokwi simulator](https://wokwi.com/projects/480902183433964545).
 
