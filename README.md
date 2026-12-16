@@ -1,4 +1,4 @@
-# F1 Lights Reaction Timer
+# F1 Lights Reaction Time Game
 
 An ESP32 game that recreates a Formula 1 race start. Five red lights come on one by one, then go out after a random delay, and you hit the button as fast as you can. Your reaction time shows on an OLED screen in milliseconds, and your top 5 times are saved on a leaderboard that survives a restart.
 
