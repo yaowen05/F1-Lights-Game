@@ -1,7 +1,3 @@
-## 🚧 TO ADD (delete this section when done)
-
-- [ ] **Repo About box** (gear icon next to "About" on the repo page): it's still empty. Add a one-line description, the Wokwi link as the website, and topics like `esp32`, `platformio`, `wokwi`, `oled`
-
 # F1 Lights Reaction Timer
 
 An ESP32 game that recreates a Formula 1 race start. Five red lights come on one by one, then go out after a random delay, and you hit the button as fast as you can. Your reaction time shows on an OLED screen in milliseconds, and your top 5 times are saved on a leaderboard that survives a restart.
