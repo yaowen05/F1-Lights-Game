@@ -2,9 +2,9 @@
 
 An ESP32 game that recreates a Formula 1 race start. Five red lights come on one by one, then go out after a random delay, and you hit the button as fast as you can. Your reaction time shows on an OLED screen in milliseconds, and your top 5 times are saved on a leaderboard that survives a restart.
 
-![Finished build](build.jpg)
+![Finished build](media/build.jpg)
 
-▶️ [Watch the demo video](demo.mp4)
+▶️ [Watch the demo video](media/demo.mp4)
 
 🧪 [Try it in Wokwi](https://wokwi.com/projects/480902183433964545)
 
@@ -45,6 +45,8 @@ Instead of `delay()`, the waits during the start sequence use a `waitAndWatch()`
 
 ## Wiring
 
+![Wiring diagram](media/wiring.png)
+
 | Component | ESP32 pin |
 | --- | --- |
 | LED 1–5 (through 220 Ω) | GPIO 23, 22, 21, 19, 18 |
@@ -56,7 +58,20 @@ Instead of `delay()`, the waits during the start sequence use a `waitAndWatch()`
 
 The OLED uses custom I²C pins set with `Wire.begin(OLED_SDA, OLED_SCL)`, because GPIO 21 and 22 (the ESP32's default I²C pins) are used by the lights.
 
-![Wiring diagram](wiring.png)
+## Project structure
+
+```
+F1_Lights_Game/
+├── src/
+│   └── main.cpp      ← game code
+├── media/
+│   ├── build.jpg     ← photo of the finished build
+│   ├── demo.mp4      ← demo video
+│   └── wiring.png    ← wiring diagram
+├── platformio.ini    ← board, framework and library settings
+├── LICENSE
+└── README.md
+```
 
 ## Build and upload
 
